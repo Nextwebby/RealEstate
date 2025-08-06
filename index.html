@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Real Estate</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+   <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+    <div class="container">
+      <!-- Logo -->
+      <a class="navbar-brand fw-bold fs-3" href="#" style="color: #2563eb;">EstatePro</a>
+      
+      <!-- Mobile Toggle Button -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      
+      <!-- Nav Links -->
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item"><a class="nav-link" href="#hero-section">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#property-section">Properties</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services-section">Services</a></li>
+
+          <li class="nav-item"><a class="nav-link" href="#offerings-section">offerings</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+        
+        <!-- CTA Button -->
+        <button class="btn btn-primary fw-bold px-4 py-2">Get Started</button>
+      </div>
+    </div>
+  </nav>
+
+   <!-- Hero Section -->
+    <section class="hero-section" id="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <!-- Content Side -->
+                <div class="col-lg-6 mb-5 mb-lg-0">
+                    <h1 class="display-4 fw-bold mb-4">Find Your <span class="text-primary">Dream Home</span> Today</h1>
+                    <p class="lead mb-4">Discover premium properties in the most desirable locations. We've helped over 5,000 families find their perfect home.</p>
+                    
+                    <div class="d-flex flex-wrap gap-3 mb-5">
+                        <button class="btn btn-primary btn-lg px-4 py-3">
+                            <i class="fas fa-search me-2"></i> Browse Properties
+                        </button>
+                        <button class="btn btn-outline-primary btn-lg px-4 py-3">
+                            <i class="fas fa-video me-2"></i> Virtual Tours
+                        </button>
+                    </div>
+                    
+                    <div class="stats d-flex gap-5">
+                        <div>
+                            <h3 class="text-primary mb-0">10K+</h3>
+                            <p>Properties</p>
+                        </div>
+                        <div>
+                            <h3 class="text-primary mb-0">95%</h3>
+                            <p>Client Satisfaction</p>
+                        </div>
+                        <div>
+                            <h3 class="text-primary mb-0">20+</h3>
+                            <p>Years Experience</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Carousel Side -->
+                <div class="col-lg-6">
+                    <div id="propertyCarousel" class="carousel slide shadow-lg rounded-4 overflow-hidden" data-bs-ride="carousel">
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#propertyCarousel" data-bs-slide-to="0" class="active"></button>
+                            <button type="button" data-bs-target="#propertyCarousel" data-bs-slide-to="1"></button>
+                            <button type="button" data-bs-target="#propertyCarousel" data-bs-slide-to="2"></button>
+                        </div>
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" class="d-block w-100" alt="Luxury Home">
+                                <div class="carousel-caption d-none d-md-block">
+                                    <h5>Modern Villa</h5>
+                                    <p>Miami Beach, Florida</p>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" class="d-block w-100" alt="Apartment">
+                                <div class="carousel-caption d-none d-md-block">
+                                    <h5>Downtown Apartment</h5>
+                                    <p>New York City</p>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <img src="https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" class="d-block w-100" alt="Countryside Home">
+                                <div class="carousel-caption d-none d-md-block">
+                                    <h5>Countryside Estate</h5>
+                                    <p>Aspen, Colorado</p>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#propertyCarousel" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon"></span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#propertyCarousel" data-bs-slide="next">
+                            <span class="carousel-control-next-icon"></span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     <!-- Properties Section -->
+     <section class="property-section" id="property-section">
+        <div class="container">
+            <div class="section-heading text-center mb-5">
+            <h2 data-aos="fade-up">Our Featured Properties</h2>
+
+            </div>
+            <div class="row">
+                <!-- Property 1 -->
+                <div class="col-12 col-md-6 col-lg-4 mb-4">
+                    <div class="card-container">
+                        <div class="card">
+                            <div class="front-content" style="background-image: url('https://images.unsplash.com/photo-1564013799919-ab600027ffc6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80');">
+                                <div class="price-tag">$1,250,000</div>
+                            </div>
+                            <div class="content">
+                                <h3 class="heading">Modern Villa</h3>
+                                <div class="location">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>Miami Beach, FL</span>
+                                </div>
+                                <div class="features">
+                                    <div class="feature">
+                                        <i class="fas fa-bed"></i>
+                                        <span>4 Beds</span>
+                                    </div>
+                                    <div class="feature">
+                                        <i class="fas fa-bath"></i>
+                                        <span>3 Baths</span>
+                                    </div>
+                                    <div class="feature">
+                                        <i class="fas fa-vector-square"></i>
+                                        <span>2,450 sqft</span>
+                                    </div>
+                                </div>
+                                <button class="view-btn">View Property</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Property 2 -->
+                <div class="col-12 col-md-6 col-lg-4 mb-4">
+                    <div class="card-container">
+                        <div class="card">
+                            <div class="front-content" style="background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80');">
+                                <div class="price-tag">$850,000</div>
+                            </div>
+                            <div class="content">
+                                <h3 class="heading">Downtown Apartment</h3>
+                                <div class="location">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>New York, NY</span>
+                                </div>
+                                <div class="features">
+                                    <div class="feature">
+                                        <i class="fas fa-bed"></i>
+                                        <span>3 Beds</span>
+                                    </div>
+                                    <div class="feature">
+                                        <i class="fas fa-bath"></i>
+                                        <span>2 Baths</span>
+                                    </div>
+                                    <div class="feature">
+                                        <i class="fas fa-vector-square"></i>
+                                        <span>1,850 sqft</span>
+                                    </div>
+                                </div>
+                                <button class="view-btn">View Property</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Property 3 -->
+                <div class="col-12 col-md-6 col-lg-4 mb-4">
+                    <div class="card-container">
+                        <div class="card">
+                            <div class="front-content" style="background-image: url('https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80');">
+                                <div class="price-tag">$950,000</div>
+                            </div>
+                            <div class="content">
+                                <h3 class="heading">Countryside Estate</h3>
+                                <div class="location">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>Aspen, CO</span>
+                                </div>
+                                <div class="features">
+                                    <div class="feature">
+                                        <i class="fas fa-bed"></i>
+                                        <span>5 Beds</span>
+                                    </div>
+                                    <div class="feature">
+                                        <i class="fas fa-bath"></i>
+                                        <span>4 Baths</span>
+                                    </div>
+                                    <div class="feature">
+                                        <i class="fas fa-vector-square"></i>
+                                        <span>3,200 sqft</span>
+                                    </div>
+                                </div>
+                                <button class="view-btn">View Property</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button class="view-btn">View All Property</button>
+
+        </div>
+    </section>
+
+     <section class="services-section" id="services-section">
+        <div class="container">
+            <div class=" section-heading text-center mb-5 ">
+                <h2 class="display-5 fw-bold "data-aos="fade-up">Our Services</h2>
+                <p class="lead text-muted" data-aos="fade-up">Comprehensive real estate solutions tailored to your needs</p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Buy Property -->
+                <div class="col-md-6 col-lg-3 animate__animated animate__fadeInUp animate__delay-1s">
+                    <div class="service-item">
+                        <div class="service-icon">
+                            <i class="fas fa-home"></i>
+                        </div>
+                        <h3>Buy Property</h3>
+                        <p>Find your dream home from our curated collection of premium properties across top locations.</p>
+                        <a href="#" class="service-link">
+                            Explore listings <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Sell Property -->
+                <div class="col-md-6 col-lg-3 animate__animated animate__fadeInUp animate__delay-1-2s">
+                    <div class="service-item">
+                        <div class="service-icon">
+                            <i class="fas fa-hand-holding-usd"></i>
+                        </div>
+                        <h3>Sell Property</h3>
+                        <p>Maximize your property's value with our expert valuation and marketing strategies.</p>
+                        <a href="#" class="service-link">
+                            Get valuation <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Rent Property -->
+                <div class="col-md-6 col-lg-3 animate__animated animate__fadeInUp animate__delay-1-4s">
+                    <div class="service-item">
+                        <div class="service-icon">
+                            <i class="fas fa-key"></i>
+                        </div>
+                        <h3>Rent Property</h3>
+                        <p>Discover flexible rental options for short-term or long-term accommodation needs.</p>
+                        <a href="#" class="service-link">
+                            View rentals <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Invest -->
+                <div class="col-md-6 col-lg-3 animate__animated animate__fadeInUp animate__delay-1-6s">
+                    <div class="service-item">
+                        <div class="service-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3>Invest</h3>
+                        <p>Grow your wealth with our carefully selected high-return investment properties.</p>
+                        <a href="#" class="service-link">
+                            Investment options <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    
+
+      <!-- Key Offerings Section -->
+    <section class="offerings-section" id="offerings-section">
+        <div class="container">
+            <div class="offerings-container">
+                <!-- Image Side -->
+                <div class="col-lg-6 offerings-image ">
+                    <img src="./images/gif2.gif" alt="Modern Home">
+                </div>
+                
+                <!-- Content Side -->
+                <div class="col-lg-6 offerings-content">
+                     <div class=" section-heading mb-5 text-center">
+                <h2 class="display-5 fw-bold "data-aos="fade-up">Offerings</h2>
+            </div>
+                    
+                    <!-- Expert Guide -->
+                    <div class="offering-item" data-delay="0.2">
+                        <div class="offering-icon">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                        <h3>Expert Guidance</h3>
+                        <p>Our certified agents provide personalized property recommendations and negotiation expertise to get you the best deal possible.</p>
+                    </div>
+                    
+                    <!-- Client Satisfaction -->
+                    <div class="offering-item" data-delay="0.4">
+                        <div class="offering-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h3>Client Satisfaction</h3>
+                        <p>With a 98% satisfaction rate, we prioritize your needs through every step of the buying or selling process.</p>
+                    </div>
+                    
+                    <!-- Market Insights -->
+                    <div class="offering-item" data-delay="0.6">
+                        <div class="offering-icon">
+                            <i class="fas fa-chart-pie"></i>
+                        </div>
+                        <h3>Market Insights</h3>
+                        <p>Get access to exclusive market data and trends to make informed real estate decisions with confidence.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- contact -->
+
+       
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="row contact-container">
+                <!-- Contact Image -->
+                <div class="col-lg-6 contact-image ">
+                   <img src="./images/house.jpg" alt="" height="500px">
+                </div>
+                
+                <!-- Contact Content -->
+                <div class="col-lg-6 contact-content animate__animated animate__fadeInRight">
+                    <h2 class="section-title">Get In Touch</h2>
+                    <p class="text-muted">Have questions? Reach out to our team for assistance.</p>
+                    
+                    <div class="contact-info">
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-map-marker-alt mx-auto"></i>
+                            </div>
+                            <div class="info-content">
+                                <h4>Our Office</h4>
+                                <p>123 Real Estate Ave, Suite 100<br>Miami, FL 33101</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-phone-alt mx-auto"></i>
+                            </div>
+                            <div class="info-content">
+                                <h4>Call Us</h4>
+                                <p>+1 (305) 555-1234<br>Mon-Fri: 9am-6pm</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-envelope mx-auto"></i>
+                            </div>
+                            <div class="info-content">
+                                <h4>Email Us</h4>
+                                <p>info@realestate.com<br>support@realestate.com</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <form class="contact-form">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <input type="text" class="form-control" placeholder="Your Name" required>
+                            </div>
+                            <div class="col-md-6">
+                                <input type="email" class="form-control" placeholder="Your Email" required>
+                            </div>
+                        </div>
+                        <input type="text" class="form-control" placeholder="Subject">
+                        <textarea class="form-control" placeholder="Your Message" required></textarea>
+                        <button type="submit" class="submit-btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+       <!-- Footer Section -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <!-- About Column -->
+                <div class="col-lg-4 col-md-6 footer-col">
+                    <a href="#" class="footer-logo">Estate<span>Pro</span></a>
+                    <div class="footer-about">
+                        <p>We're a leading real estate agency specializing in luxury properties and investment opportunities across prime locations worldwide.</p>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+
+                <!-- Quick Links Column -->
+                <div class="col-lg-2 col-md-6 footer-col">
+                    <h3 class="footer-heading">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Properties</a></li>
+                        <li><a href="#">Services</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services Column -->
+                <div class="col-lg-2 col-md-6 footer-col">
+                    <h3 class="footer-heading">Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Buy Property</a></li>
+                        <li><a href="#">Sell Property</a></li>
+                        <li><a href="#">Rent Property</a></li>
+                        <li><a href="#">Property Valuation</a></li>
+                        <li><a href="#">Investment</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Column -->
+                <div class="col-lg-4 col-md-6 footer-col">
+                    <h3 class="footer-heading">Contact Info</h3>
+                    <ul class="contact-info">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>123 Real Estate Ave, Suite 100<br>Miami, FL 33101</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone-alt"></i>
+                            <span>+1 (305) 555-1234<br>Mon-Fri: 9am-6pm</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <span>info@estatepro.com<br>support@estatepro.com</span>
+                        </li>
+                    </ul>
+
+                    <h3 class="footer-heading">Newsletter</h3>
+                    <form class="newsletter-form">
+                        <input type="email" class="newsletter-input" placeholder="Your Email" required>
+                        <button type="submit" class="newsletter-btn"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 EstatePro. All Rights Reserved. | Designed with <i class="fas fa-heart" style="color: var(--secondary);"></i> Roobs</p>
+            </div>
+        </div>
+    </footer>
+
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+  AOS.init();
+</script>
+  <script src="script.js"></script>
+  
+</body>
+</html>
